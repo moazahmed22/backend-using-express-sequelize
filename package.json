@@ -1,0 +1,20 @@
+{
+  "name": "moaz-ahmed-sun-wen-7.30-10.30-online-sequalize-01067909906",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.2",
+    "sequelize": "^6.37.8"
+  }
+}
